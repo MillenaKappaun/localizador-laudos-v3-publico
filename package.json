@@ -1,0 +1,13 @@
+{
+  "name": "localizador-laudos",
+  "version": "0.3.0",
+  "description": "Localizador de laudos V3 com tema escuro e relatório de pendentes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check main.js && node --check renderer.js && node --check preload.js && node --check excel-reader.js && node --check search-worker.js"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}
